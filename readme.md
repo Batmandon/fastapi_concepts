@@ -8,7 +8,7 @@ https://fastapi.tiangolo.com/hi/tutorial/query-params-str-validations/
 
 ## Run the application
 
-If you want to see for curiosty other than its not important anyway.
+If you want to see for curiosty, other than its not important anyway.
 
 ```bash
 pip install fastapi "pydantic[email]" uvicorn
